@@ -1,0 +1,10 @@
+LICENSE.md
+README.md
+pyproject.toml
+server.py
+iflow_mcp_azure_samples_mcp_sdk_functions_hosting_python.egg-info/PKG-INFO
+iflow_mcp_azure_samples_mcp_sdk_functions_hosting_python.egg-info/SOURCES.txt
+iflow_mcp_azure_samples_mcp_sdk_functions_hosting_python.egg-info/dependency_links.txt
+iflow_mcp_azure_samples_mcp_sdk_functions_hosting_python.egg-info/entry_points.txt
+iflow_mcp_azure_samples_mcp_sdk_functions_hosting_python.egg-info/requires.txt
+iflow_mcp_azure_samples_mcp_sdk_functions_hosting_python.egg-info/top_level.txt

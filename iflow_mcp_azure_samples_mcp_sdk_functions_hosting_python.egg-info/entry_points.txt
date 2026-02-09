@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_azure-samples-mcp-sdk-functions-hosting-python = server:app
